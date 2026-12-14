@@ -1,0 +1,13 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
