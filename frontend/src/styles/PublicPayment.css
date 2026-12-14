@@ -1,0 +1,240 @@
+
+.public-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 22px;
+}
+
+.public-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 12px 40px rgba(30, 40, 90, 0.07);
+}
+
+.public-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 19px;
+}
+
+.public-brand-icon {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #2454e8;
+    color: white;
+    font-weight: bold;
+}
+
+.public-heading {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.public-heading span {
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.public-heading h1 {
+    margin: 10px 0;
+    color: #172b60;
+    font-size: 36px;
+}
+
+.public-heading p {
+    margin: 0;
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.public-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 13px;
+    background: #f7f8fc;
+}
+
+.public-details div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.public-details span {
+    color: #858ca1;
+    font-size: 12px;
+}
+
+.public-details strong {
+    max-width: 60%;
+    font-size: 13px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.public-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.public-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.public-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e5e7ef;
+    border-radius: 10px;
+    background: white;
+    color: #17213b;
+    font-size: 13px;
+}
+
+.public-form button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2454e8;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.public-form button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.public-error {
+    padding: 12px;
+    border-radius: 9px;
+    background: #fff0f0;
+    color: #c62828;
+    font-size: 13px;
+}
+
+.public-disclaimer {
+    margin: 23px 0 0;
+    color: #9a9fb0;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.public-result {
+    text-align: center;
+}
+
+.public-result-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.public-result-icon.success {
+    background: #e8f7ef;
+    color: #16834b;
+}
+
+.public-result-icon.failure {
+    background: #fff0f0;
+    color: #c62828;
+}
+
+.public-result h1 {
+    font-size: 23px;
+}
+
+.public-result > p {
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.public-result-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 13px;
+    background: #f7f8fc;
+    text-align: left;
+}
+
+.public-result-details span {
+    color: #858ca1;
+    font-size: 12px;
+}
+
+.public-result-details strong {
+    font-size: 12px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.public-warning {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #f4d8c7;
+    border-radius: 11px;
+    background: #fffaf7;
+    color: #9b5635;
+    text-align: left;
+}
+
+.public-warning p {
+    margin-bottom: 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.public-back-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.public-back-button:hover {
+    background: rgba(128, 128, 128, 0.12);
+}
+
+@media (max-width: 480px) {
+    .public-container {
+        padding: 13px;
+    }
+
+    .public-card {
+        padding: 23px 18px;
+    }
+}

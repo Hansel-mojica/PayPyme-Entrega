@@ -1,0 +1,263 @@
+
+.history-container {
+    width: 100%;
+    max-width: 760px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 20px 50px;
+}
+
+.history-header {
+    margin-bottom: 25px;
+}
+
+.history-back {
+    padding: 0;
+    border: none;
+    background: none;
+    color: #2454e8;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.history-header h1 {
+    margin: 22px 0 7px;
+    font-size: 25px;
+}
+
+.history-header p {
+    margin: 0;
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.history-card {
+    padding: 23px;
+    border: 1px solid #ececf3;
+    border-radius: 17px;
+    background: white;
+    box-shadow: 0 8px 30px rgba(30, 40, 90, 0.04);
+}
+
+.history-summary {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.history-summary strong {
+    font-size: 25px;
+}
+
+.history-summary span {
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.history-filters {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    margin-bottom: 10px;
+}
+
+.history-filters button {
+    flex-shrink: 0;
+    padding: 9px 13px;
+    border: 1px solid #e5e7ef;
+    border-radius: 20px;
+    background: white;
+    color: #68718a;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.history-filters button.active {
+    border-color: #2454e8;
+    background: #2454e8;
+    color: white;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.history-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 5px;
+    border: none;
+    border-bottom: 1px solid #f0f0f5;
+    background: white;
+    color: #17213b;
+    text-align: left;
+    cursor: pointer;
+}
+
+.history-item:hover {
+    background: #fafbff;
+}
+
+.history-item-main,
+.history-item-side {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.history-item-main {
+    min-width: 0;
+}
+
+.history-item-main strong,
+.history-item-side > strong {
+    font-size: 13px;
+}
+
+.history-item-main span,
+.history-item-main small {
+    color: #858ca1;
+    font-size: 12px;
+}
+
+.history-item-side {
+    align-items: flex-end;
+    flex-shrink: 0;
+}
+
+.history-status {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-aprobada {
+    color: #16834b;
+}
+
+.status-pendiente,
+.status-procesando {
+    color: #b27a16;
+}
+
+.status-rechazada,
+.status-cancelada {
+    color: #c53c3c;
+}
+
+.flag-label {
+    color: #c75a25;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.history-empty {
+    padding: 35px 10px;
+    text-align: center;
+}
+
+.history-empty h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.history-empty p {
+    margin: 0;
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.history-error {
+    color: #c62828;
+}
+
+.detail-heading {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.detail-heading > span:first-child {
+    color: #858ca1;
+    font-size: 13px;
+}
+
+.detail-heading h1 {
+    margin: 10px 0;
+    color: #172b60;
+    font-size: 32px;
+}
+
+.detail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin: 25px 0;
+}
+
+.detail-list div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #f0f0f5;
+}
+
+.detail-list span {
+    color: #858ca1;
+    font-size: 12px;
+}
+
+.detail-list strong {
+    max-width: 60%;
+    font-size: 13px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.history-alert {
+    padding: 16px;
+    border: 1px solid #f4d8c7;
+    border-radius: 12px;
+    background: #fffaf7;
+    color: #9b5635;
+}
+
+.history-alert strong {
+    font-size: 14px;
+}
+
+.history-alert p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.history-alert small {
+    font-size: 11px;
+    color: #a47760;
+}
+
+@media (max-width: 480px) {
+    .history-container {
+        padding: 20px 13px 35px;
+    }
+
+    .history-card {
+        padding: 17px 14px;
+    }
+
+    .history-item {
+        gap: 8px;
+    }
+
+    .history-item-main strong,
+    .history-item-side > strong {
+        font-size: 12px;
+    }
+}
